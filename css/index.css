@@ -1,0 +1,68 @@
+header {
+    background-color: #B8DAD8;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+button {
+    background-color: #00545f;
+    color: aliceblue;
+    border-radius: 5px;
+    border: solid 1px black;
+}
+
+.logo {
+    background-color: #00545f;
+    height: 70px;
+    width: 70px;
+    border-radius: 100%;
+    border: solid 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    background-color: #2C7A84;
+    gap: 7%;
+    padding-left: 5%;
+}
+
+nav p {
+    background-color: #B8DAD8;
+    width: 10%;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: #00545f solid 2px;
+}
+
+.materia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.img {
+    background-color: #2C7A84;
+    width: 100px;
+    height: 100px;
+    border: #00545f solid 2px;
+}
+
+.conteudo {
+    background-color: #B8DAD8;
+    width: 85%;
+    height: 100px;
+    border: #00545f solid 2px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: right;
+    gap: 20px;
+}
